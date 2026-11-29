@@ -37,7 +37,7 @@ Every score in this repository is produced by deterministic rule engines (zero L
 - **XRechnung 3.0 & ZUGFeRD (EN 16931) Validator & Printable Viewer:** <https://liebreichsoftware.com/tools/de/xrechnung-zugferd-pruefen/>
 
 ### Connect via Python SDK, Model Context Protocol (MCP), or REST API
-Reproduce any row deterministically in Python (`pip install git+https://github.com/Liebreich-Software/liebreich-python.git`) with built-in **Ed25519 cryptographic attestation verification**:
+Reproduce any row deterministically in Python (`pip install liebreich`) with built-in **Ed25519 cryptographic attestation verification**:
 
 ```python
 from liebreich import LiebreichClient
