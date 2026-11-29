@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "German Corporate Compliance, Accessibility (BFSG / EAA) & Cyber-Hygiene Benchmarks (DAX 40, MDAX 50 & Top 50 E-Commerce)"
+message: "If you cite or republish findings from these empirical datasets, please cite Liebreich Software as below."
+type: dataset
+authors:
+  - name: "Liebreich Software"
+    website: "https://liebreichsoftware.com"
+repository-code: "https://github.com/Liebreich-Software/german-corporate-compliance-benchmarks"
+url: "https://liebreichsoftware.com/research/dax-40-bfsg-nis2-benchmark-2026/"
+license: CC-BY-4.0
+version: "2026.11"
+date-released: "2026-11-29"
+keywords:
+  - wcag-2-2
+  - bfsg
+  - european-accessibility-act
+  - nis2
+  - dmarc
+  - dax-40
+  - mdax-50
+  - cybersecurity
+  - germany

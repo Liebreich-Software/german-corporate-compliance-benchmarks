@@ -1,0 +1,51 @@
+shop,category,domain,bfsg_status,bfsg_score,bfsg_grade,bfsg_findings,bfsg_critical,bfsg_serious,bfsg_has_statement,bfsg_rule_ids,cyber_status,cyber_score,cyber_grade,dmarc_policy,tls_version,has_hsts,has_csp,has_security_txt
+ABOUT YOU,Mode & Schuhe,aboutyou.de,ok,0,F,13,9,2,True,empty-link; form-control-missing-label; missing-document-title; missing-h1; missing-main-landmark; missing-skip-link,partial,77,B,quarantine,TLSv1.3,True,True,True
+Alternate,Elektronik & IT,alternate.de,error,,,,,,,,partial,65,C+,none,TLSv1.3,True,True,False
+BAUHAUS,Baumarkt & Garten,bauhaus.info,unreachable,,,,,,,,ok,80,B+,none,TLSv1.3,True,False,True
+Baur Versand,Mode & Wohnen,baur.de,ok,0,F,65,63,1,True,aria-hidden-focusable; data-table-missing-headers; empty-button; empty-link; heading-level-skipped,partial,52,D,none,TLSv1.3,False,False,False
+Bergfreunde,Sport & Outdoor,bergfreunde.de,error,,,,,,,,partial,76,B,reject,TLSv1.3,True,True,False
+Bike-Discount,Fahrrad & Sport,bike-discount.de,unreachable,,,,,,,,partial,69,C+,quarantine,TLSv1.3,False,True,False
+bonprix,Mode & Wohnen,bonprix.de,ok,0,F,80,72,8,True,aria-hidden-focusable; empty-link; insufficient-contrast,partial,77,B,reject,TLSv1.3,True,True,False
+Breuninger,Mode & Premium,breuninger.com,ok,0,F,37,16,7,True,ambiguous-link-text; aria-hidden-focusable; duplicate-id; empty-button; empty-link; svg-icon-no-accessible-name,ok,79,B,reject,TLSv1.3,True,True,True
+Conrad Electronic,Technik & Elektronik,conrad.de,error,,,,,,,,partial,74,B-,reject,TLSv1.3,True,True,False
+Cyberport,Elektronik & IT,cyberport.de,unreachable,,,,,,,,partial,76,B,reject,TLSv1.3,False,True,False
+Decathlon,Sport & Outdoor,decathlon.de,unreachable,,,,,,,,partial,82,B+,reject,TLSv1.3,True,True,True
+dm-drogerie markt,Drogerie & Beauty,dm.de,ok,74,B-,4,0,2,False,missing-accessibility-statement; missing-h1; missing-main-landmark; missing-skip-link,partial,80,B+,reject,TLSv1.3,True,True,True
+DocMorris,Online-Apotheke,docmorris.de,ok,0,F,154,50,1,True,ambiguous-link-text; aria-hidden-focusable; duplicate-id; empty-button; empty-link; missing-skip-link,partial,75,B,quarantine,TLSv1.3,True,True,True
+Douglas,Beauty & Parfümerie,douglas.de,unreachable,,,,,,,,partial,57,D,reject,TLSv1.3,False,False,False
+EMP Merchandising,Mode & Entertainment,emp.de,ok,0,F,46,37,3,True,ambiguous-link-text; duplicate-id; empty-link; insufficient-contrast,partial,77,B,reject,TLSv1.3,True,True,False
+Fielmann,Optik & Gesundheit,fielmann.de,partial,0,F,24,6,6,True,ambiguous-link-text; duplicate-id; empty-button; form-control-missing-label; missing-skip-link; svg-icon-no-accessible-name,partial,70,B-,reject,TLSv1.3,False,True,False
+Flaconi,Beauty & Parfümerie,flaconi.de,unreachable,,,,,,,,partial,81,B+,reject,TLSv1.2,True,True,False
+Fressnapf,Tierbedarf,fressnapf.de,ok,0,F,123,5,16,False,ambiguous-link-text; aria-hidden-focusable; duplicate-id; empty-link; heading-level-skipped; img-missing-alt; insufficient-contrast; missing-accessibility-statement; missing-skip-link,partial,64,C,none,TLSv1.3,True,False,False
+Globetrotter,Sport & Outdoor,globetrotter.de,unreachable,,,,,,,,partial,57,D,reject,TLSv1.3,False,False,False
+Home24,Möbel & Wohnen,home24.de,unreachable,,,,,,,,partial,69,C+,quarantine,TLSv1.3,True,True,False
+Hornbach,Baumarkt & Garten,hornbach.de,error,,,,,,,,partial,84,B+,reject,TLSv1.3,True,True,True
+Hugendubel,Bücher & Medien,hugendubel.de,ok,0,F,125,94,22,False,ambiguous-link-text; empty-button; empty-link; form-control-missing-label; insufficient-contrast; missing-accessibility-statement; missing-h1; missing-skip-link,partial,51,D,none,TLSv1.3,False,False,False
+IKEA Deutschland,Möbel & Wohnen,ikea.com,ok,91,A,1,0,1,False,missing-accessibility-statement,ok,86,A-,reject,TLSv1.3,True,True,True
+Kaufland.de,Marktplatz & Generalist,kaufland.de,unreachable,,,,,,,,partial,71,B-,reject,TLSv1.3,False,True,False
+Klingel / Bader,Mode & Versand,bader.de,ok,0,F,50,33,16,True,empty-button; empty-link; multiple-h1; svg-icon-no-accessible-name,partial,65,C+,reject,TLSv1.3,False,True,False
+Lampenwelt,Wohnen & Licht,lampenwelt.de,ok,0,F,49,33,14,False,empty-link; form-control-missing-label; heading-level-skipped; img-missing-alt; insufficient-contrast; missing-accessibility-statement; missing-h1,partial,70,B-,quarantine,TLSv1.3,True,True,False
+Lidl Online-Shop,Generalist & Discounter,lidl.de,ok,0,F,183,170,10,True,aria-hidden-focusable; duplicate-id; empty-button; empty-link; form-control-missing-label; img-missing-alt; insufficient-contrast; missing-skip-link; svg-icon-no-accessible-name,partial,74,B-,none,TLSv1.3,True,True,False
+MediaMarkt,Elektronik,mediamarkt.de,ok,48,D,6,2,0,True,duplicate-id; empty-button; empty-link; multiple-h1,partial,71,B-,reject,TLSv1.3,True,False,False
+medimops,Re-Commerce & Bücher,medimops.de,unreachable,,,,,,,,partial,79,B,reject,TLSv1.3,True,True,False
+Medpex,Online-Apotheke,medpex.de,ok,0,F,151,48,1,True,ambiguous-link-text; aria-hidden-focusable; duplicate-id; empty-button; empty-link; missing-skip-link,partial,77,B,reject,TLSv1.3,True,True,True
+Mindfactory,Elektronik & IT,mindfactory.de,error,,,,,,,,partial,72,B-,none,TLSv1.3,True,True,False
+Mister Spex,Optik & Gesundheit,misterspex.de,ok,0,F,18,14,1,False,ambiguous-link-text; aria-hidden-focusable; duplicate-id; empty-button; empty-link; missing-accessibility-statement; multiple-h1,partial,79,B,quarantine,TLSv1.3,True,True,True
+Notebooksbilliger,Elektronik & IT,notebooksbilliger.de,unreachable,,,,,,,,partial,57,D,reject,TLSv1.3,False,False,False
+OBI,Baumarkt & Garten,obi.de,not_found,,,,,,,,partial,69,C+,reject,TLSv1.3,True,False,False
+OTTO,Generalist & Mode,otto.de,error,,,,,,,,partial,79,B,none,TLSv1.3,True,True,True
+Peek & Cloppenburg,Mode & Schuhe,peek-cloppenburg.de,unreachable,,,,,,,,partial,71,B-,none,TLSv1.3,True,True,False
+Poco,Möbel & Wohnen,poco.de,error,,,,,,,,partial,74,B-,reject,TLSv1.3,True,False,False
+Reichelt Elektronik,Technik & Elektronik,reichelt.de,error,,,,,,,,partial,66,C+,quarantine,TLSv1.3,True,False,False
+ROSE Bikes,Fahrrad & Sport,rosebikes.de,ok,0,F,13,5,1,True,ambiguous-link-text; empty-link; form-control-missing-label; heading-level-skipped; img-missing-alt; missing-h1,partial,67,C+,none,TLSv1.3,True,True,False
+ROSSMANN,Drogerie & Beauty,rossmann.de,ok,74,B-,4,0,2,False,missing-accessibility-statement; missing-h1; missing-main-landmark; missing-skip-link,partial,69,C+,reject,TLSv1.2,True,False,True
+Saturn,Elektronik,saturn.de,ok,30,F,7,3,0,True,duplicate-id; empty-button; empty-link; multiple-h1,partial,71,B-,reject,TLSv1.3,True,False,False
+Shop Apotheke,Online-Apotheke,shop-apotheke.com,ok,0,F,33,33,0,True,aria-hidden-focusable; empty-link,ok,79,B,quarantine,TLSv1.3,True,True,False
+Tchibo,Kaffee & Lifestyle,tchibo.de,partial,0,F,149,148,0,True,aria-hidden-focusable; empty-link; missing-h1,partial,65,C+,none,TLSv1.3,True,False,True
+Thalia,Bücher & Medien,thalia.de,unreachable,,,,,,,,partial,66,C+,none,TLSv1.3,False,False,True
+Thomann,Musik & Audio,thomann.de,error,,,,,,,,partial,58,D,none,TLSv1.3,False,True,False
+toom Baumarkt,Baumarkt & Garten,toom.de,ok,0,F,65,23,7,True,aria-hidden-focusable; duplicate-id; empty-button; heading-level-skipped; missing-skip-link; svg-icon-no-accessible-name,partial,74,B-,reject,TLSv1.3,True,True,True
+Westwing,Möbel & Wohnen,westwing.de,ok,0,F,23,22,0,True,aria-hidden-focusable; empty-link; form-control-missing-label; missing-h1,partial,68,C+,reject,TLSv1.3,True,False,False
+XXXLutz,Möbel & Wohnen,xxxlutz.de,error,,,,,,,,partial,80,B+,reject,TLSv1.3,True,True,False
+Zalando,Mode & Schuhe,zalando.de,error,,,,,,,,partial,76,B,reject,TLSv1.3,True,True,True
+zooplus,Tierbedarf,zooplus.de,error,,,,,,,,partial,63,C,none,TLSv1.3,True,False,False

@@ -1,0 +1,51 @@
+company,sector,domain,cyber_score,cyber_grade,dmarc_policy,has_caa,has_security_txt,tls_version,bfsg_score,bfsg_grade,bfsg_findings,bfsg_has_statement,bfsg_status
+AIXTRON SE,Halbleiter,aixtron.com,74,B-,quarantine,False,False,TLSv1.3,0,F,14,False,HIGH_LAWSUIT_RISK
+Aroundtown SA,Immobilien,aroundtown.de,75,B,reject,False,False,TLSv1.3,0,F,32,False,HIGH_LAWSUIT_RISK
+Aurubis AG,Industrie & Metall,aurubis.com,72,B-,quarantine,False,False,TLSv1.3,0,F,25,False,HIGH_LAWSUIT_RISK
+Bechtle AG,IT & Systemhaus,bechtle.com,74,B-,quarantine,False,False,TLSv1.3,0,F,51,True,HIGH_LAWSUIT_RISK
+Befesa S.A.,Umwelttechnik,befesa.com,,,,False,False,,,,,,blocked_or_timeout
+Bilfinger SE,Industrieservice,bilfinger.com,46,F,reject,False,False,TLSv1.2,,,,,blocked_or_timeout
+Carl Zeiss Meditec AG,Medizintechnik,zeiss.com,80,B+,quarantine,False,True,TLSv1.3,0,F,11,True,HIGH_LAWSUIT_RISK
+CTS Eventim AG & Co. KGaA,Ticketing & Medien,eventim.de,55,D,reject,False,False,TLSv1.3,,,,,blocked_or_timeout
+Delivery Hero SE,E-Commerce & Delivery,deliveryhero.com,70,B-,quarantine,False,False,TLSv1.2,,,,,blocked_or_timeout
+Deutsche Lufthansa AG,Luftfahrt,lufthansa.com,90,A,reject,False,True,TLSv1.3,,,,,blocked_or_timeout
+DWS Group GmbH & Co. KGaA,Asset Management,dws.com,77,B,reject,True,False,TLSv1.3,74,B-,4,False,ACTION_REQUIRED
+Evonik Industries AG,Chemie,evonik.com,72,B-,reject,False,False,TLSv1.3,0,F,24,False,HIGH_LAWSUIT_RISK
+FlatexDEGIRO AG,FinTech & Broker,flatexdegiro.com,74,B-,reject,True,False,TLSv1.3,1,F,6,False,HIGH_LAWSUIT_RISK
+Fraport AG,Infrastruktur,fraport.com,59,D,missing,False,True,TLSv1.3,0,F,123,False,HIGH_LAWSUIT_RISK
+freenet AG,Telekommunikation,freenet.de,68,C+,quarantine,True,True,TLSv1.3,0,F,91,True,HIGH_LAWSUIT_RISK
+Fuchs SE,Chemie,fuchs.com,68,C+,quarantine,False,False,TLSv1.3,0,F,12,False,HIGH_LAWSUIT_RISK
+Gerresheimer AG,Pharma & Verpackung,gerresheimer.com,63,C,none,True,True,,,,,,blocked_or_timeout
+HelloFresh SE,E-Commerce & Food,hellofresh.de,65,C+,quarantine,False,False,TLSv1.2,0,F,40,True,HIGH_LAWSUIT_RISK
+Hensoldt AG,Defense & Sensorik,hensoldt.net,77,B,quarantine,False,False,TLSv1.3,0,F,19,False,HIGH_LAWSUIT_RISK
+Hochtief AG,Bau & Infrastruktur,hochtief.de,80,B+,reject,True,False,TLSv1.3,0,F,31,False,HIGH_LAWSUIT_RISK
+HUGO BOSS AG,Mode & Handel,hugoboss.com,68,C+,reject,True,False,TLSv1.3,,,,,blocked_or_timeout
+Hypoport SE,FinTech,hypoport.de,72,B-,none,True,False,TLSv1.3,0,F,33,False,HIGH_LAWSUIT_RISK
+IONOS Group SE,Cloud & Hosting,ionos.de,69,C+,reject,True,True,TLSv1.2,0,F,214,True,HIGH_LAWSUIT_RISK
+Jenoptik AG,Photonik,jenoptik.com,92,A,reject,True,True,TLSv1.3,0,F,14,False,HIGH_LAWSUIT_RISK
+Jungheinrich AG,Intralogistik,jungheinrich.de,86,A-,reject,False,True,TLSv1.3,,,,,blocked_or_timeout
+K+S AG,Rohstoffe,kpluss.com,49,F,missing,False,False,TLSv1.3,,,,,blocked_or_timeout
+KION Group AG,Industrie,kiongroup.com,81,B+,reject,False,True,TLSv1.3,0,F,207,False,HIGH_LAWSUIT_RISK
+Knorr-Bremse AG,Mobilität & Industrie,knorr-bremse.com,,,,False,False,,,,,,blocked_or_timeout
+Krones AG,Maschinenbau,krones.com,87,A-,reject,True,True,TLSv1.3,,,,,blocked_or_timeout
+Lanxess AG,Chemie,lanxess.com,71,B-,reject,False,False,TLSv1.3,0,F,27,False,HIGH_LAWSUIT_RISK
+LEG Immobilien SE,Immobilien,leg-wohnen.de,65,C+,none,False,False,TLSv1.3,,,,,blocked_or_timeout
+Nemetschek SE,Bausoftware,nemetschek.com,64,C,quarantine,False,False,TLSv1.3,0,F,61,False,HIGH_LAWSUIT_RISK
+Nordex SE,Erneuerbare Energie,nordex-online.com,79,B,none,True,False,TLSv1.3,0,F,29,False,HIGH_LAWSUIT_RISK
+PUMA SE,Sport & Handel,puma.com,68,C+,quarantine,False,False,TLSv1.3,87,A-,2,True,ACTION_REQUIRED
+Rational AG,Maschinenbau,rational-online.com,79,B,quarantine,False,False,TLSv1.3,0,F,17,False,HIGH_LAWSUIT_RISK
+Redcare Pharmacy N.V.,Online-Apotheke,shop-apotheke.com,79,B,quarantine,True,False,TLSv1.3,0,F,33,True,HIGH_LAWSUIT_RISK
+RTL Group S.A.,Medien,rtl.com,66,C+,quarantine,False,False,TLSv1.2,0,F,37,False,HIGH_LAWSUIT_RISK
+Scout24 SE,Digital-Plattform,immobilienscout24.de,60,C,reject,False,True,TLSv1.3,,,,,blocked_or_timeout
+Siltronic AG,Halbleiter,siltronic.com,78,B,reject,False,False,TLSv1.3,0,F,24,False,HIGH_LAWSUIT_RISK
+Sixt SE,Mobilität,sixt.de,70,B-,quarantine,False,False,TLSv1.3,0,F,10,True,HIGH_LAWSUIT_RISK
+SMA Solar Technology AG,Solartechnik,sma.de,83,B+,quarantine,False,True,TLSv1.3,0,F,57,True,HIGH_LAWSUIT_RISK
+Stabilus SE,Automobilzulieferer,stabilus.com,70,B-,none,False,True,TLSv1.3,0,F,53,False,HIGH_LAWSUIT_RISK
+Stroeer SE & Co. KGaA,Werbung & Medien,stroeer.de,72,B-,none,False,False,TLSv1.3,0,F,79,False,HIGH_LAWSUIT_RISK
+TAG Immobilien AG,Immobilien,tag-ag.com,89,A-,reject,True,True,TLSv1.3,0,F,18,False,HIGH_LAWSUIT_RISK
+Talanx AG,Versicherung,talanx.com,69,C+,quarantine,False,False,TLSv1.3,,,,,blocked_or_timeout
+TeamViewer SE,Software,teamviewer.com,89,A-,reject,False,True,TLSv1.3,0,F,18,True,HIGH_LAWSUIT_RISK
+thyssenkrupp AG,Industrie,thyssenkrupp.com,82,B+,quarantine,False,False,TLSv1.3,31,F,54,False,HIGH_LAWSUIT_RISK
+Traton SE,Nutzfahrzeuge,traton.com,82,B+,reject,False,True,TLSv1.3,0,F,30,False,HIGH_LAWSUIT_RISK
+TUI AG,Touristik,tui.com,77,B,none,False,True,TLSv1.3,0,F,42,True,HIGH_LAWSUIT_RISK
+Wacker Chemie AG,Chemie,wacker.com,73,B-,reject,True,True,TLSv1.3,0,F,21,False,HIGH_LAWSUIT_RISK
