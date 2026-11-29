@@ -36,8 +36,18 @@ Every score in this repository is produced by deterministic rule engines (zero L
 - **EU DORA & NIS2 Supplier KYB Dossier:** <https://liebreichsoftware.com/tools/nis2-supplier-check/>
 - **XRechnung 3.0 & ZUGFeRD (EN 16931) Validator & Printable Viewer:** <https://liebreichsoftware.com/tools/de/xrechnung-zugferd-pruefen/>
 
-### Connect via Model Context Protocol (MCP) or REST API
-AI agents (Claude Code, Cursor, Windsurf, OpenAI, LangGraph) can query all **12 deterministic tools** immediately with zero signup:
+### Connect via Python SDK, Model Context Protocol (MCP), or REST API
+Reproduce any row deterministically in Python (`pip install git+https://github.com/Liebreich-Software/liebreich-python.git`) with built-in **Ed25519 cryptographic attestation verification**:
+
+```python
+from liebreich import LiebreichClient
+
+client = LiebreichClient()
+report = client.audit_website_360("https://liebreichsoftware.com")
+assert client.verify_attestation(report)["valid"]
+```
+
+Or connect AI agents (Claude Code, Cursor, Windsurf, OpenAI, LangGraph) to all **12 deterministic MCP tools** immediately with zero signup:
 
 ```json
 {
