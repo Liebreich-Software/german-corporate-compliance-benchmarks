@@ -10,6 +10,20 @@ Open, reproducible empirical compliance datasets covering **190 major German cor
 
 ---
 
+## Snapshot `2026-12` — DACH-BFSG-Transparenz-Index (66 Domains, B2B2B-Agentur-Edition)
+
+> **Für Shopware-, Shopify- & WooCommerce-Agenturen (DACH):** Betreuen Sie 10 bis 200 Kunden-Shops unter dem **Barrierefreiheitsstärkungsgesetz (BFSG / WCAG 2.2 AA)** und **NIS2 (§ 30 BSIG)**? Dieser offene, reproduzierbare Datensatz zeigt an **66 realen DACH-Domains** (inkl. Ed25519-signiertem Nachweis, CC-BY-4.0), welche konkreten DOM-, Kontrast-, Formular- und § 14-Mängel im Live-Betrieb auftreten — und wie Agenturen Kunden-Portfolios automatisiert prüfen.
+
+- **Interaktiver Live-Index & kostenloser Re-Scan (0 €):** <https://liebreichsoftware.com/bfsg-index/> · <https://liebreichsoftware.com/verify/>
+- **Offener 2026-12 Datensatz (66 Domains, Ed25519-signiert):** [`dach-bfsg-transparenz-index-2026.csv`](data/2026-12/dach-bfsg-transparenz-index-2026.csv) · [`dach-bfsg-transparenz-index-2026.json`](data/2026-12/dach-bfsg-transparenz-index-2026.json)
+- **Direkte Self-Serve-Agentur-Pakete (sofort einsatzbereit, DE-Rechnung):**
+  - **Multi-Domain-Compliance-Paket (bis 50 Kunden-Domains, `€199` einmalig):** <https://liebreichsoftware.com/pricing/?plan=nis2-199&src=dach_gh_benchmark>
+  - **360°-Shop-Audit-Bundle (BFSG + DSGVO/TDDDG + Impressum + Cyber, `€199`):** <https://liebreichsoftware.com/pricing/?plan=bundle-360-199&src=dach_gh_benchmark>
+  - **Agentur-CI / White-Label-API (`120 req/min`, `€49/Monat`):** <https://liebreichsoftware.com/pricing/?plan=api-pro-49&src=dach_gh_benchmark>
+- **Automatisierte Kunden-Shop-Prüfung in GitHub Actions:** [`Liebreich-Software/eu-compliance-action@v1`](https://github.com/Liebreich-Software/eu-compliance-action)
+
+---
+
 ## Snapshot `2026-11` — Exact Primary-Source Cohort Metrics (`190` Entities)
 
 | Cohort | Cyber Audited | Crawlable Homepages (BFSG) | Avg. Cyber Score | Avg. BFSG Score | Weak / Missing DMARC (`none` or absent) | Missing § 14 Statement | Open CSV Dataset | Full Study (EN / DE) |
